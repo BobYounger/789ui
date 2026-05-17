@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# macOS metadata
+.DS_Store
+._*
+
+# Large media (skipped per repo policy)
+*.gif
+car/gifs/
+drone/gifs/
+
+# IDE
+.idea/
+.vscode/
+*.swp
